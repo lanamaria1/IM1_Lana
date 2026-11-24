@@ -1,6 +1,9 @@
-const themeLink = document.querySelector("#theme-toggle");
-
-themeLink.addEventListener("click", () => {
+document.getElementById("theme-toggle").addEventListener("click", () => {
     const html = document.documentElement;
-    html.dataset.theme = html.dataset.theme === "dark" ? "light" : "dark";
+    const aktuellesTheme = html.getAttribute("data-theme");
+
+    html.setAttribute(
+        "data-theme",
+        aktuellesTheme === "dark" ? "light" : "dark"
+    );
 });

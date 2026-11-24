@@ -14,52 +14,13 @@
 
 body {
     margin: 0;
-    padding: 24px 16px;
-    background-color: var(--color-primary);
-    color: var(--color-text);
+    padding: 100px 3%;
+    background-color: #F1F0E8;
     font-family: "Manrope", sans-serif;
 }
 
-.header {
-    min-height: 150px;
-    padding: 15px 50px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+header {
     background-color: var(--color-secondary);
-}
-
-.header__logo img {
-    display: block;
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-}
-
-.header__nav {
-    display: flex;
-    align-items: center;
-    gap: 56px;
-}
-
-.header__nav a,
-.theme-link {
-    color: var(--color-text);
-    font: inherit;
-    font-size: 20px;
-    text-decoration: none;
-}
-
-.theme-link {
-    padding: 0;
-    border: 0;
-    background: none;
-    cursor: pointer;
-}
-
-.header__nav a:hover,
-.theme-link:hover {
-    text-decoration: underline;
 }
 
 .hero {
