@@ -3,6 +3,7 @@
     --color-secondary: #E3E7DD;
     --color-olive-light: #758466;
     --color-text: #29302B;
+    --font-size-h2: 26px;
 }
 
 :root[data-theme="dark"] {
@@ -17,10 +18,12 @@ body {
     padding: 100px 3%;
     background-color: var(--color-primary);
     font-family: "Manrope", sans-serif;
+    font-size: 18px;
+    color: var(--color-text);
 }
 
 header {
-    min-height: 230px;
+    min-height: 150px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -30,14 +33,14 @@ header {
 nav {
     display: flex;
     align-items: center;
-    gap: 90px;
+    gap: 100px;
 }
 
 nav a,
 nav button {
     color: var(--color-text);
     font-family: inherit;
-    font-size: 30px;
+    font-size: 26px;
     font-weight: 500;
     text-decoration: none;
 }
@@ -98,7 +101,7 @@ nav button:hover {
     z-index: 1;
     background: linear-gradient(
             90deg,
-            rgba(32, 37, 33, 0.75),
+            rgba(32, 37, 33, 0.8),
             transparent 70%
     );
 }
@@ -119,7 +122,7 @@ nav button:hover {
 }
 
 .hero__text p {
-    font-size: 24px;
+    font-size: var(--font-size-h2);
     font-weight: 700;
 }
 
@@ -140,20 +143,19 @@ nav button:hover {
 
 .feature h2 {
     margin: 0 0 16px;
-    font-size: 28px;
+    font-size: var(--font-size-h2);
 }
 
 .feature p {
     max-width: 360px;
     margin: 0 auto;
-    font-size: 20px;
     line-height: 1.4;
 }
 
 .shoe-stories {
     display: grid;
     gap: 30px;
-    margin-top: 40px;
+    margin-top: 60px;
 }
 
 .shoe-story {
@@ -178,7 +180,7 @@ nav button:hover {
 
 .shoe-story__copy h2 {
     margin: 0 0 14px;
-    font-size: 28px;
+    font-size: var(--font-size-h2);
 }
 
 .shoe-story__copy p {
@@ -194,8 +196,56 @@ nav button:hover {
     object-fit: cover;
 }
 
+.statement {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 28px;
+    font-family: "Manrope", sans-serif;
+    font-size: 30px;
+    margin-top: 60px;
+}
+
+.statement h2::before{
+    content: "";
+    display: block;
+    height: 6px;
+    background-color: var(--color-olive-light);
+    width: 110px;
+    margin-bottom: 16px;
+}
+
+.statement a{
+    text-decoration: none;
+    color: inherit;
+    font-size: 16px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-olive-light);
+    padding: 16px 32px;
+    width: 128px;
+}
+
 footer {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     background-color: var(--color-secondary);
+    padding: 0 28px;
+    margin-top: 60px;
+}
+
+.footer-right a{
+    background-color: var(--color-olive-light);
+    color: var(--color-text);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 32px;
+    text-decoration: none;
+    width: 128px;
 }
 
 @media (max-width: 700px) {
