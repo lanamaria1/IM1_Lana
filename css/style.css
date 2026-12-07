@@ -14,7 +14,7 @@
 }
 
 body {
-    margin: 0;
+    margin: 8px;
     padding: 100px 3%;
     background-color: var(--color-primary);
     font-family: "Manrope", sans-serif;
@@ -55,27 +55,6 @@ nav button {
 nav a:hover,
 nav button:hover {
     text-decoration: underline;
-}
-
-@media (max-width: 700px) {
-    body {
-        padding: 30px 5%;
-    }
-
-    header {
-        min-height: 150px;
-    }
-
-    nav {
-        gap: 20px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav a,
-    nav button {
-        font-size: 18px;
-    }
 }
 
 .hero {
@@ -246,6 +225,24 @@ footer {
     padding: 16px 32px;
     text-decoration: none;
     width: 128px;
+}
+
+.kontaktseite_einleitung {
+    background-color: var(--color-secondary);
+    padding: 0 28px;
+    margin-top: 60px;
+    display: grid;
+}
+
+.kontaktformular {
+    background-color: var(--color-secondary);
+    padding: 0 28px;
+}
+
+.kontaktformular form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
 }
 
 @media (max-width: 700px) {
