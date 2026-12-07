@@ -229,20 +229,54 @@ footer {
 
 .kontaktseite_einleitung {
     background-color: var(--color-secondary);
-    padding: 0 28px;
+    padding: 28px;
     margin-top: 60px;
-    display: grid;
 }
 
 .kontaktformular {
     background-color: var(--color-secondary);
-    padding: 0 28px;
+    padding: 28px;
+    margin-top: 60px;
 }
 
 .kontaktformular form {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
+}
+
+.formularfeld {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formularfeld input,
+.formularfeld textarea {
+    padding: 16px;
+    border: none;
+    border-radius: 4px;
+    font: inherit;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.nachricht {
+    grid-column: 1 / -1;
+}
+
+.nachricht textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.kontaktformular input[type="submit"] {
+    padding: 16px 32px;
+    border: none;
+    border-radius: 4px;
+    font: inherit;
+    cursor: pointer;
+    justify-self: start;
 }
 
 @media (max-width: 700px) {
