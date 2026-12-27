@@ -387,7 +387,7 @@ footer {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    padding-bottom: 28px;
+    padding: 0 28px 28px;
 }
 
 .race-gallery__images figure {
@@ -434,6 +434,16 @@ footer {
     margin: 0;
 }
 
+/* KLEINE ÜBERSCHRIFTEN */
+
+.about-intro span,
+.race-intro span,
+.race-map span,
+.race-gallery span {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--color-text);
+}
 
 @media (max-width: 700px) {
     .shoe-story,
