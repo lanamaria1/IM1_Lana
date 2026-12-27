@@ -401,6 +401,10 @@ footer {
     object-fit: cover;
 }
 
+.race-gallery__images figure:last-child img {
+    object-position: center top;
+}
+
 .race-gallery__images figcaption {
     font-size: 16px;
     font-weight: 600;
