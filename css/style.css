@@ -81,8 +81,7 @@ nav button:hover {
     background: linear-gradient(
             90deg,
             rgba(32, 37, 33, 0.8),
-            transparent 70%
-    );
+            transparent 70%);
 }
 
 .hero__text {
