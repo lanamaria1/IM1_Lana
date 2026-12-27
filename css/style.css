@@ -407,7 +407,7 @@ footer {
 
 .race-gallery__images figcaption {
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 400;
     margin-top: 16px;
 }
 
@@ -450,6 +450,22 @@ footer {
 }
 
 @media (max-width: 700px) {
+
+    header {
+        min-height: 100px;
+    }
+
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a,
+    nav button {
+        font-size: 16px;
+    }
+
     .shoe-story,
     .shoe-story--reverse {
         grid-template-columns: 1fr;
@@ -457,3 +473,9 @@ footer {
             "copy"
             "image";
     }
+    
+    .race-gallery__images {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
