@@ -327,6 +327,43 @@ footer {
     margin-top: 28px;
 }
 
+/* RACE MAP */
+
+.race-map {
+    margin-top: 60px;
+}
+
+.race-map__copy {
+    background-color: var(--color-secondary);
+    padding: 28px;
+}
+
+.race-map__copy h2 {
+    font-size: var(--font-size-h2);
+    margin: 16px 0 0;
+}
+
+.race-map img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+.race-map .map-dark {
+    display: none;
+}
+
+:root[data-theme="dark"] .map-light {
+    display: none;
+}
+
+:root[data-theme="dark"] .map-dark {
+    display: block;
+}
+
+
+
 @media (max-width: 700px) {
     .shoe-story,
     .shoe-story--reverse {
