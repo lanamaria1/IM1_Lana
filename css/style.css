@@ -407,6 +407,33 @@ footer {
     margin-top: 16px;
 }
 
+/* IMPRESSUM */
+
+.impressum {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    gap: 40px;
+    background-color: var(--color-secondary);
+    padding: 28px;
+    margin-top: 60px;
+}
+
+.impressum h2 {
+    font-size: var(--font-size-h2);
+    margin: 0 0 10px;
+}
+
+.impressum h3 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.impressum p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+
 
 @media (max-width: 700px) {
     .shoe-story,
