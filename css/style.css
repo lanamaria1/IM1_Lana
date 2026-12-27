@@ -305,6 +305,28 @@ footer {
     margin: 0 0 28px;
 }
 
+/* MEIN RACE */
+
+.race-intro {
+    background-color: var(--color-secondary);
+    padding: 28px;
+    margin-top: 60px;
+}
+
+.race-intro h2 {
+    font-size: var(--font-size-h2);
+    margin: 16px 0;
+}
+
+.race-intro p {
+    line-height: 1.5;
+    margin: 0;
+}
+
+.race-intro p + p {
+    margin-top: 28px;
+}
+
 @media (max-width: 700px) {
     .shoe-story,
     .shoe-story--reverse {
